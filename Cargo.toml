@@ -34,7 +34,7 @@ png = "0.18"
 # and stylo_taffy's initializer (convert.rs:966) dies with E0063 — a build
 # failure in a dependency, before this crate's own code is even reached.
 # Requesting no features leaves blitz-dom's own list as the sole contributor.
-taffy = { version = "0.15", default-features = false }
+taffy = { version = "0.16", default-features = false }
 # Needed because blitz-net spawns a tokio task per sub-resource fetch.
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
 

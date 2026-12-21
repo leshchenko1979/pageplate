@@ -158,7 +158,7 @@ dependencies = [
  "stylo_taffy",
  "stylo_traits",
  "svgtypes",
- "taffy",
+ "taffy 0.15.1",
  "thin-vec",
  "thread_local",
  "url",
@@ -212,7 +212,7 @@ dependencies = [
  "skrifa",
  "smallvec",
  "stylo",
- "taffy",
+ "taffy 0.15.1",
  "usvg",
 ]
 
@@ -1537,7 +1537,7 @@ dependencies = [
  "blitz-traits",
  "peniko",
  "png",
- "taffy",
+ "taffy 0.16.1",
  "tokio",
 ]
 
@@ -2349,7 +2349,7 @@ dependencies = [
  "bitflags",
  "stylo",
  "stylo_atoms",
- "taffy",
+ "taffy 0.15.1",
 ]
 
 [[package]]
@@ -2447,6 +2447,12 @@ dependencies = [
  "slotmap",
  "smallvec",
 ]
+
+[[package]]
+name = "taffy"
+version = "0.16.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0540afe6467b1fe9ac55f748212d517f3ae349e77c00aaafb3e57095576c2c8b"
 
 [[package]]
 name = "tempfile"
